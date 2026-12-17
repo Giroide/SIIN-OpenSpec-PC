@@ -8,26 +8,10 @@ git
 
 - [x] **Tarea 3 — Seleccionar GPU y decidir refrigeración de CPU** — Zotac Gaming GeForce RTX 4060 Twin Edge 8 GB (`ZT-D40600E-10M`, 221,4 × 122,7 × 43,1 mm, 2 slots, 115–120 W, PSU rec. 500 W, 1×8p PCIe, ref. 336,99 €) + AMD Wraith Stealth incluido en Ryzen 5 5600 BOX (54 mm, 0 €). Nota académica: se mantiene pese al exceso sobre 800 € a precios de 17/12/2026 para completar Tareas 4–7.
 
-- [ ] **Tarea 4 — Elegir chasis (nuevo o de segunda mano)**
-  - **Dependencia:** Tareas 1, 2 y 3.
-  - **Reglas a verificar:** `R-ECON-03`, `R-FIS-01`, `R-FIS-02`, `R-FIS-03`, `R-FIS-04`, `R-COMP-04`.
-  - **Acción:** seleccionar una caja compatible comprobando numéricamente que: largo máx. GPU > largo GPU + margen; altura máx. disipador > altura disipador; soporta formato de placa y PSU; tiene bahía para el HDD elegido; ocupa ≤ 1 m²; incluye ventilación adecuada (o añadir ventiladores). Si es de segunda mano, verificar estado, tornillería/separadores, panel frontal y envío.
-  - **Criterio de validación:** ninguna incompatibilidad física ni térmica; dimensiones documentadas en mm.
+- [x] **Tarea 4 — Elegir chasis (nuevo o de segunda mano)** — MSI MAG FORGE M100R Negra (`MAG FORGE M100R` / `10405218`, nueva, 36,99 € PcComponentes a 17/12/2026). Medidas: 388×200×423 mm (0,0776 m² ≤ 1 m²), mATX/ITX, GPU máx. 300 mm (+78,6 mm margen vs. 221,4 mm), CPU cooler máx. 160 mm (+106 mm vs. 54 mm), bahías hasta 2× 3,5" + 2× 2,5", 4× 120 mm ARGB incl. (3 front. + 1 tras., mesh). Límite PSU heredado a Tarea 5: ATX ≤ 180 mm (con bandeja 3,5" instalada).
 
-- [ ] **Tarea 5 — Elegir fuente de alimentación (PSU)**
-  - **Dependencia:** Tareas 1, 2, 3 y 4.
-  - **Reglas a verificar:** `R-ELEC-01`, `R-ELEC-02`, `R-ELEC-03`, `R-FIS-03`, `R-ECON-03` (nueva).
-  - **Acción:** seleccionar una PSU nueva de marca reconocida con certificación ≥ 80 Plus Bronze y protecciones eléctricas básicas. Contrastar potencia frente al cálculo con margen y recomendación oficial de la GPU, listar conectores nativos (24p, EPS, PCIe exactos, SATA) y comprobar su formato/longitud en el chasis elegido.
-  - **Criterio de validación:** cero adaptadores necesarios, potencia con margen de seguridad y compatibilidad física confirmada con el chasis.
+- [x] **Tarea 5 — Elegir fuente de alimentación (PSU)** — Seasonic CORE BC-650 (`SRP-CBC651-A5A51JF` / EAN `4711173879435`, nueva, 57,18 € PcComponentes a 17/12/2026, envío gratis). 650 W (+12 V: 54 A / 648 W vs. 500 W rec. GPU y 367,9 W calc.), 80 PLUS Bronze, ATX 3.1 (sin 12V-2x6), cables fijos, 140×150×86 mm (+40 mm margen vs. 180 mm chasis), 5 años garantía. Conectores: 1× 24/20p, 2× CPU 8/4p, 2× PCIe 8/6p (sin adaptadores), 3× SATA. Protecciones oficiales: OCP, OPP, OTP, OVP, SCP, UVP.
 
-- [ ] **Tarea 6 — Auditoría final y tabla de presupuesto definitivo**
-  - **Dependencia:** Tareas 1 a 5 aprobadas.
-  - **Reglas a verificar:** **todas** (`R-ECON-01` a `R-COMP-04`) y criterios de aceptación de `spec.md`.
-  - **Acción:** elaborar la tabla final con cada componente exacto, estado (nuevo / 2.ª mano si es el chasis), tienda o referencia, precio con IVA, gastos de envío y suma total. Adjuntar checklist final de cumplimiento con todas las medidas críticas (mm, vatios, conectores, socket, RAM, bahías).
-  - **Criterio de validación:** total final **≤ 800,00 €** con IVA y envío incluidos y 0 reglas pendientes o incumplidas.
+- [x] **Tarea 6 — Auditoría final y tabla de presupuesto definitivo** — Completada el 17/12/2026 (PcComponentes + fichas oficiales). Subtotal hardware nuevo (8 piezas): **1.139,71 €** (+339,71 € / +42,46 % vs. tope de 800 €; excepción académica acordada en Tarea 3). Envío: 0 € en Península (vendidos por PcC ≥ 50 €); a confirmar en cesta para Baleares/islas y CPU vendida por OCASIONIA. Contingencia cable SATA (si faltara en caja de placa): +2,33–2,69 €. Resto de reglas (`R-ECON-03`, `R-FIS-01..04`, `R-ELEC-01..03`, `R-COMP-01..04`): **CUMPLE** (verificar en caja si la Seasonic trae 2 o 3 SATA).
 
-- [ ] **Tarea 7 — Redactar la guía de montaje físico paso a paso**
-  - **Dependencia:** Tarea 6 aprobada.
-  - **Reglas a verificar:** alcance confirmado en `proposal.md`.
-  - **Acción:** escribir la guía de montaje personalizada para los modelos concretos elegidos en la Tarea 6 (siguiendo los 6 bloques de `design.md`), incluyendo verificación de primer arranque en BIOS y detección de SSD, HDD y RAM.
-  - **Criterio de validación:** un alumno puede seguir la guía de principio a fin sin dudas sobre qué cable o tornillo corresponde a cada componente.
+- [x] **Tarea 7 — Redactar la guía de montaje físico paso a paso** — Guía personalizada completada para Ryzen 5 5600 Box + Wraith Stealth + MSI B550M PRO-VDH WIFI + G.Skill Aegis 2×8 GB + Forgeon Nimbus 500 1 TB (`M2_1` bajo disipador Shield Frozr) + Seagate BarraCuda 3,5" 2 TB + Zotac RTX 4060 Twin Edge + MSI MAG FORGE M100R + Seasonic CORE BC-650. Incluye avisos de ESD, pines AM4, chapa I/O suelta, cable SATA previo a la GPU, pinout `JFP1`, ARGB/SATA, A-XMP 3200 MHz, detección de discos y temperaturas iniciales.
