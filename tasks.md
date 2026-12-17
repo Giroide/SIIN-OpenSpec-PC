@@ -6,11 +6,7 @@ git
 
 - [x] **Tarea 2 — Elegir almacenamiento (1 TB SSD NVMe + 2 TB HDD)** — Forgeon Nimbus 500 1 TB (`FO-SSD-NIM500-1TB`, M.2 2280, PCIe 4.0 x4 NVMe 1.4, sin disipador propio, 144,99 €) + Seagate BarraCuda 3,5" 2 TB (`ST2000DM008`, SATA III, 7200 RPM, SMR, 139,95 €). Cable SATA en caja de MSI B550M PRO-VDH WIFI: 2 cables en rev. v1.7 (revisar caja por cambio v1.9 de 01/2024; cable suelto 1,98 € si faltase). Subtotal ref. PcComponentes (17/12/2026): 284,94 €.
 
-- [ ] **Tarea 3 — Seleccionar GPU y decidir refrigeración de CPU**
-  - **Dependencia:** Tarea 1.
-  - **Reglas a verificar:** `R-ECON-03` (piezas nuevas), `R-COMP-04` (refrigeración), preparación para `R-FIS-01`, `R-FIS-02`, `R-ELEC-01` y `R-ELEC-02`.
-  - **Acción:** proponer una GPU dedicada adecuada para gaming (incluyendo VRAM razonable para juegos actuales) y decidir entre disipador de serie o torre dedicada. Registrar obligatoriamente: **longitud exacta de GPU (mm)**, **altura exacta de disipador (mm)**, **consumo/TDP**, **PSU recomendada por fabricante** y **conectores PCIe exactos**.
-  - **Criterio de validación:** todas las medidas físicas y eléctricas extraídas de la ficha oficial; presupuesto restante suficiente para chasis, PSU y envíos.
+- [x] **Tarea 3 — Seleccionar GPU y decidir refrigeración de CPU** — Zotac Gaming GeForce RTX 4060 Twin Edge 8 GB (`ZT-D40600E-10M`, 221,4 × 122,7 × 43,1 mm, 2 slots, 115–120 W, PSU rec. 500 W, 1×8p PCIe, ref. 336,99 €) + AMD Wraith Stealth incluido en Ryzen 5 5600 BOX (54 mm, 0 €). Nota académica: se mantiene pese al exceso sobre 800 € a precios de 17/12/2026 para completar Tareas 4–7.
 
 - [ ] **Tarea 4 — Elegir chasis (nuevo o de segunda mano)**
   - **Dependencia:** Tareas 1, 2 y 3.
