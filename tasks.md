@@ -4,11 +4,7 @@
 git 
 - [x] **Tarea 1 — Definir plataforma base** — Ryzen 5 5600 BOX (AM4, 65 W TDP, con Wraith Stealth, sin iGPU) + MSI B550M PRO-VDH WIFI (B550, mATX, 4 DIMM, 2 M.2, 4 SATA, Flash BIOS Button) + 16 GB (2×8 GB) DDR4-3200 CL16. Coste real: [AÑADIR €].
 
-- [ ] **Tarea 2 — Elegir almacenamiento (1 TB SSD NVMe + 2 TB HDD)**
-  - **Dependencia:** Tarea 1.
-  - **Reglas a verificar:** `R-COMP-02`, `R-COMP-03` (capacidades mínimas), `R-ECON-03` (piezas nuevas).
-  - **Acción:** seleccionar 1 TB SSD M.2 NVMe y 2 TB HDD, indicando formato exacto (M.2 2280 y 3,5" o 2,5"), interfaz, confirmación de ranuras/puertos libres en la placa base elegida y si se incluye cable SATA.
-  - **Criterio de validación:** ambas unidades encajan sin conflictos en la placa de la Tarea 1 y suman capacidades exigidas.
+- [x] **Tarea 2 — Elegir almacenamiento (1 TB SSD NVMe + 2 TB HDD)** — Forgeon Nimbus 500 1 TB (`FO-SSD-NIM500-1TB`, M.2 2280, PCIe 4.0 x4 NVMe 1.4, sin disipador propio, 144,99 €) + Seagate BarraCuda 3,5" 2 TB (`ST2000DM008`, SATA III, 7200 RPM, SMR, 139,95 €). Cable SATA en caja de MSI B550M PRO-VDH WIFI: 2 cables en rev. v1.7 (revisar caja por cambio v1.9 de 01/2024; cable suelto 1,98 € si faltase). Subtotal ref. PcComponentes (17/12/2026): 284,94 €.
 
 - [ ] **Tarea 3 — Seleccionar GPU y decidir refrigeración de CPU**
   - **Dependencia:** Tarea 1.
