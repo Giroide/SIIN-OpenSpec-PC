@@ -1,12 +1,8 @@
 # Plan de ejecución paso a paso — PC 800 €
 
 > **Regla de trabajo:** ejecutar **una sola tarea cada vez**. No avanzar a la siguiente hasta comprobar y aprobar el resultado de la actual.
-
-- [ ] **Tarea 1 — Definir plataforma base (CPU + placa base + 16 GB RAM)**
-  - **Dependencia:** ninguna.
-  - **Reglas a verificar:** `R-COMP-01`, `R-COMP-03` (16 GB RAM), `R-FIS-03` (formato placa), `R-ECON-03` (piezas nuevas).
-  - **Acción:** seleccionar un pack compatible (valorando coste total DDR4 vs. DDR5), indicando socket, chipset, compatibilidad de BIOS, formato (ATX/micro-ATX), cantidad de ranuras DIMM, ranuras M.2 NVMe y puertos SATA disponibles, más si la CPU incluye disipador.
-  - **Criterio de validación:** compatibilidad 100 % confirmada en especificaciones oficiales y precio acumulado dentro del margen previsto para el resto del equipo.
+git 
+- [x] **Tarea 1 — Definir plataforma base** — Ryzen 5 5600 BOX (AM4, 65 W TDP, con Wraith Stealth, sin iGPU) + MSI B550M PRO-VDH WIFI (B550, mATX, 4 DIMM, 2 M.2, 4 SATA, Flash BIOS Button) + 16 GB (2×8 GB) DDR4-3200 CL16. Coste real: [AÑADIR €].
 
 - [ ] **Tarea 2 — Elegir almacenamiento (1 TB SSD NVMe + 2 TB HDD)**
   - **Dependencia:** Tarea 1.
